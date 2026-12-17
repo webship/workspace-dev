@@ -1,17 +1,23 @@
 # @webship.co/workspace-dev
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-dev) · [GitHub](https://github.com/webship/workspace-dev) · [Issues](https://github.com/webship/workspace-dev/issues) · [Releases](https://github.com/webship/workspace-dev/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/dev) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 The **Dev** workspace of the [Webship Workspace](https://github.com/webship/workspace) dashboard:
 the `dev/` folder (type `sites`), its settings file (`core/config/workspace.dev.settings.yml`),
 its commands and its docs, as a plugin.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-dev
+bash core/scripts/plugins.sh --require @webship.co/workspace-dev
 bash core/scripts/plugins.sh --activate dev --with-needs     # puts `dev` on the workspaces list of settings.yml
 bash core/scripts/plugins.sh --install dev      # the folder, its settings file (once), its commands, its docs (once)
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require dev --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The settings file and the docs are placed once and never overwritten: they hold what you put there.
 `--deactivate` takes the workspace off the list; the folder and its content stay.
